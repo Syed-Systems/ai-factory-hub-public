@@ -1,0 +1,71 @@
+# AI Factory Hub by Syed Systems — Full Reference (llms-full.txt)
+
+> Complete product, architecture, security, and FAQ reference for AI Factory Hub by Syed Systems by Syed Systems (SMCTi). Last updated: 2026-12-06.
+
+## Overview
+**AI Factory Hub** is an agentic IDE and controlled AI infrastructure platform under development by **[Syed Systems](https://syedsystems.dev)** (division of **SMCTi**). It enables engineering teams and enterprises to chat with AI, build and orchestrate custom agents (prompts, tools, rules, evaluation gates), and fine-tune LLMs and compact small language models (SLMs) from dataset preparation through dedicated private or cloud model serving.
+
+> **Current Status:** AI Factory Hub is **in development**. Organizations needing immediate custom AI implementation, SLM fine-tuning, or Industry 5.0 workflow engineering can engage Syed Systems via [syedsystems.dev/services/ai-implementation](https://syedsystems.dev/services/ai-implementation).
+
+---
+
+# AI Factory Hub Planned Capabilities
+
+## 1. Agentic IDE & Orchestration
+- Interactive AI workspace for authoring, debugging, and governing custom agents.
+- Explicit prompt, tool, and deterministic rule pipelines so agents operate inside verifiable guardrails.
+
+## 2. LLM & SLM Fine-Tuning Pipeline
+- Curated dataset preparation, formatting, and quality validation.
+- Structured evaluation harnesses to compare base models against fine-tuned domain LLMs and SLMs before promotion.
+
+## 3. Controlled Infrastructure & Dedicated Serving
+- Supports controlled cloud deployments (AWS, Azure, OCI, Cloudflare) and private/edge model serving for sensitive industrial and enterprise workloads.
+
+
+---
+
+# AI Factory Hub Conceptual Architecture
+
+```mermaid
+flowchart LR
+    Team["Engineering & Domain Teams"] --> IDE["Agentic IDE Workspace
+(Chat · Agents · Rules · Evals)"]
+    IDE --> Data["Dataset Prep & Evaluation Pipeline"]
+    Data --> Tune["LLM / SLM Fine-Tuning Engine"]
+    Tune --> Serve["Dedicated Model Serving
+(Controlled Cloud or Private Edge)"]
+    IDE --> Workflows["Deterministic Enterprise Workflows
+(ERP · Industrial · Internal Tools)"]
+```
+
+Built on the same Industry 5.0 human-in-the-loop philosophy proven in Syed Systems' production **[SMCTi Intelligent ERP](https://syedsystems.dev/case-study/smcti-intelligent-erp)** and **[NSBL Intelligent ERP](https://syedsystems.dev/case-study/nsbl-intelligent-erp)** deployments.
+
+
+---
+
+# AI Factory Hub Security & Governance Principles
+
+- **Controlled Model & Data Boundaries:** Designed for organizations that require explicit custody over training datasets, evaluation benchmarks, and inference endpoints.
+- **Deterministic Guardrails:** Separates model reasoning from deterministic tool permissions and human approval gates.
+- **Responsible Disclosure:** Report any security concern privately to **[info@syedsystems.dev](mailto:info@syedsystems.dev)** (48-business-hour SLA).
+
+
+---
+
+# AI Factory Hub Frequently Asked Questions
+
+### What is AI Factory Hub?
+AI Factory Hub is an upcoming Syed Systems platform combining an agentic IDE (for chatting with AI and building governed custom agents) with controlled infrastructure for dataset prep, evaluation, and fine-tuning of LLMs and SLMs.
+
+### Is AI Factory Hub publicly available today?
+AI Factory Hub is currently in development. Teams interested in early pilots or custom AI/SLM implementation can reach out at **[syedsystems.dev/request-demo](https://syedsystems.dev/request-demo)** or **[info@syedsystems.dev](mailto:info@syedsystems.dev)**.
+
+
+---
+
+## Corporate Operator & Contact
+- Operating Brand: Syed Systems (https://syedsystems.dev)
+- Registered Entity: Syed Monsur Construction Technology & ideas Ltd. (SMCTi, https://smctiltd.com), Dhaka, Bangladesh
+- Official Hub: https://syed-systems.github.io/
+- Contact & Security: info@syedsystems.dev (48-business-hour SLA)
